@@ -1,16 +1,33 @@
-## Hi there 👋
+Daniel Mota Ferreira Silva
 
-<!--
-**danmotafs/danmotafs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Scientist & AI Engineer | Machine Learning, NLP & Power BI | Healthcare & Public Data Analytics
+Profissional de Inteligência de Dados, Analytics e Inteligência Artificial com mais de 18 anos de experiência na interseção entre Tecnologia, Dados, Gestão Pública e Saúde. Atualmente lidero a frente de Inteligência de Dados e Tecnologia no Mandato em Evidência, estruturando acervos de informações públicas, pipelines de dados e soluções baseadas em IA e Processamento de Linguagem Natural (NLP) para pesquisa, transparência e tomada de decisão estratégica.
 
-Here are some ideas to get you started:
+Principais Áreas de Atuação
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• Engenharia e Análise de Dados (BI & Analytics): Construção de pipelines ETL, modelagem dimensional (Star Schema), métricas avançadas em DAX e dashboards executivos no Power BI para monitoramento de indicadores públicos, sinistralidade, custos assistenciais e eficiência operacional.
+• Inteligência Artificial & NLP: Desenvolvimento de modelos de Machine Learning, Deep Learning e Processamento de Linguagem Natural para classificação, análise de sentimentos, sumarização e extração de informações em documentos regulatórios, registros públicos e textos clínicos.
+• Governança de Dados e Transparência Pública: Estruturação de critérios de qualidade, rastreabilidade de fontes e soluções tecnológicas orientadas a evidências.
+
+Projetos em Destaque
+
+• Elos Recovery AI (elos-recovery-ai): Solução aplicada de Inteligência Artificial e análise de dados.
+• Alagoas Political Intelligence (alagoas-political-intelligence): Inteligência de dados, monitoramento e análise estruturada de informações políticas e públicas.
+• Aldo Transparência (aldo-transparencia): Ferramenta voltada à organização, rastreabilidade e transparência de dados públicos.
+
+Formação e Certificações
+
+• Especialização em Natural Language Processing (NLP) — DeepLearning.AI
+• Microsoft Professional Certificate: AI & ML Engineering — Microsoft
+• Microsoft Professional Certificate: Power BI Data Analyst — Microsoft
+• Especialização em AI in Healthcare — Stanford University School of Medicine
+• Pós-graduação em Farmácia Hospitalar (FOC) e Graduação em Farmácia (UFBA)
+
+Stack Técnica & Ferramentas
+
+Python • Power BI • DAX • SQL • Machine Learning • Deep Learning • Natural Language Processing (NLP) • Microsoft Azure AI • ETL & Data Modeling • n8n • Git & GitHub
+
+Contato & Redes
+
+• LinkedIn: linkedin.com/in/danielmotaferreirasilva
+• E-mail: danmotafscorporativo@gmail.com
