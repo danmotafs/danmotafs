@@ -11,9 +11,10 @@ Principais Áreas de Atuação
 
 Projetos em Destaque
 
-• Elos Recovery AI (elos-recovery-ai): Solução aplicada de Inteligência Artificial e análise de dados.
-• Alagoas Political Intelligence (alagoas-political-intelligence): Inteligência de dados, monitoramento e análise estruturada de informações políticas e públicas.
-• Aldo Transparência (aldo-transparencia): Ferramenta voltada à organização, rastreabilidade e transparência de dados públicos.
+• Elos Recovery AI (elos-recovery-ai): Plataforma protótipo de auditoria hospitalar e recuperação de receita baseada em IA para operações financeiras na saúde.
+• Alagoas Political Intelligence (alagoas-political-intelligence): Pipelines ETL, análise de dados políticos, inteligência territorial e insights eleitorais para municípios de Alagoas.
+• Aldo Transparência (aldo-transparencia): Proposta independente e demonstração de saneamento e organização de dados públicos.
+• StreetFi Angels MVP (streetfi-angels-mvp): Base de dados e plataforma web desenvolvida para hackathon.
 
 Formação e Certificações
 
@@ -25,7 +26,7 @@ Formação e Certificações
 
 Stack Técnica & Ferramentas
 
-Python • Power BI • DAX • SQL • Machine Learning • Deep Learning • Natural Language Processing (NLP) • Microsoft Azure AI • ETL & Data Modeling • n8n • Git & GitHub
+Python • TypeScript • Power BI • DAX • SQL • Machine Learning • Deep Learning • Natural Language Processing (NLP) • Microsoft Azure AI • ETL & Data Modeling • n8n • Git & GitHub
 
 Contato & Redes
 
