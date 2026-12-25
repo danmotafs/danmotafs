@@ -1,34 +1,57 @@
-Daniel Mota Ferreira Silva
+# Daniel Mota Ferreira Silva
 
-Data Scientist & AI Engineer | Machine Learning, NLP & Power BI | Healthcare & Public Data Analytics
-Profissional de Inteligência de Dados, Analytics e Inteligência Artificial com mais de 18 anos de experiência na interseção entre Tecnologia, Dados, Gestão Pública e Saúde. Atualmente lidero a frente de Inteligência de Dados e Tecnologia no Mandato em Evidência, estruturando acervos de informações públicas, pipelines de dados e soluções baseadas em IA e Processamento de Linguagem Natural (NLP) para pesquisa, transparência e tomada de decisão estratégica.
+### Data, Process & AI Leader | Healthcare, Government and Public Innovation
 
-Principais Áreas de Atuação
+I lead data, AI and automation initiatives that turn complex operations into traceable, measurable decisions. My background combines 18+ years across healthcare and government, including data intelligence, process management, public transparency, operational intelligence and information governance.
 
-• Engenharia e Análise de Dados (BI & Analytics): Construção de pipelines ETL, modelagem dimensional (Star Schema), métricas avançadas em DAX e dashboards executivos no Power BI para monitoramento de indicadores públicos, sinistralidade, custos assistenciais e eficiência operacional.
-• Inteligência Artificial & NLP: Desenvolvimento de modelos de Machine Learning, Deep Learning e Processamento de Linguagem Natural para classificação, análise de sentimentos, sumarização e extração de informações em documentos regulatórios, registros públicos e textos clínicos.
-• Governança de Dados e Transparência Pública: Estruturação de critérios de qualidade, rastreabilidade de fontes e soluções tecnológicas orientadas a evidências.
+> **Evidence before narrative. Traceability before scale.**
 
-Projetos em Destaque
+## Leadership focus
 
-• Elos Recovery AI (elos-recovery-ai): Plataforma protótipo de auditoria hospitalar e recuperação de receita baseada em IA para operações financeiras na saúde.
-• Alagoas Political Intelligence (alagoas-political-intelligence): Pipelines ETL, análise de dados políticos, inteligência territorial e insights eleitorais para municípios de Alagoas.
-• Aldo Transparência (aldo-transparencia): Proposta independente e demonstração de saneamento e organização de dados públicos.
-• StreetFi Angels MVP (streetfi-angels-mvp): Base de dados e plataforma web desenvolvida para hackathon.
+- **Data & analytics:** ETL pipelines, dimensional modeling, Power BI, DAX, SQL and executive indicators for public and healthcare operations.
+- **AI & NLP:** machine learning, document intelligence, classification, summarization, sentiment analysis and information extraction from regulatory, public and clinical texts.
+- **Governance & transparency:** data quality, source traceability, auditability, least-privilege access and evidence-based decision-making.
+- **Product & project leadership:** discovery, roadmap, technical coordination, acceptance criteria, validation and go-to-market experiments.
+- **Public-sector innovation:** digital services and institutional communication that citizens and decision-makers can actually understand.
 
-Formação e Certificações
+## Selected work
 
-• Especialização em Natural Language Processing (NLP) — DeepLearning.AI
-• Microsoft Professional Certificate: AI & ML Engineering — Microsoft
-• Microsoft Professional Certificate: Power BI Data Analyst — Microsoft
-• Especialização em AI in Healthcare — Stanford University School of Medicine
-• Pós-graduação em Farmácia Hospitalar (FOC) e Graduação em Farmácia (UFBA)
+| Project | What it demonstrates |
+|---|---|
+| **Mandato em Evidência** | Data intelligence and AI/NLP for public transparency, research and strategic decision-making |
+| **Elos Recovery AI** | AI prototype for hospital audit and revenue recovery in healthcare finance operations |
+| **Alagoas Political Intelligence** | ETL pipelines, territorial intelligence and electoral/public-data insights for municipalities in Alagoas |
+| **Document Governance Engine (DGE)** | Document organization, integrity verification, migration, auditability and secure credential handling |
+| **StreetFi Angels** | SocialFi/digital identity MVP for informal workers and local merchants, born in a Solana hackathon |
+| **Ainda Dá Tempo Brasil** | Gamified learning products for Brazilian public-exam preparation |
 
-Stack Técnica & Ferramentas
+## Education & certifications
 
-Python • TypeScript • Power BI • DAX • SQL • Machine Learning • Deep Learning • Natural Language Processing (NLP) • Microsoft Azure AI • ETL & Data Modeling • n8n • Git & GitHub
+- Specialization in Natural Language Processing — DeepLearning.AI
+- Microsoft Professional Certificate: AI & ML Engineering
+- Microsoft Professional Certificate: Power BI Data Analyst
+- Specialization in AI in Healthcare — Stanford University School of Medicine
+- Postgraduate degree in Hospital Pharmacy — FOC
+- Pharmacy degree — UFBA
 
-Contato & Redes
+## Core stack
 
-• LinkedIn: linkedin.com/in/danielmotaferreirasilva
-• E-mail: danmotafscorporativo@gmail.com
+`Python` · `TypeScript` · `SQL` · `Power BI` · `DAX` · `Machine Learning` · `NLP` · `Azure AI` · `ETL` · `Supabase` · `Next.js` · `React` · `Vercel` · `Netlify` · `n8n` · `GitHub`
+
+## How I work
+
+1. Define the decision the system must support.
+2. Separate verified facts, hypotheses and recommendations.
+3. Build in controlled stages with acceptance criteria.
+4. Validate real operational behavior, not only passing tests.
+5. Document what was requested, implemented, approved and left pending.
+
+## Currently
+
+Open to leadership conversations in **healthcare, data, AI, project management, technology and innovation** — especially director, manager and coordinator roles where evidence, governance and execution matter.
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/danielmotaferreirasilva
+- Email: danmotafscorporativo@gmail.com
+- GitHub: https://github.com/danmotafs
