@@ -21,7 +21,7 @@ I lead data, AI and automation initiatives that turn complex operations into tra
 | **Mandato em Evidência** | Data intelligence and AI/NLP for public transparency, research and strategic decision-making |
 | **Elos Recovery AI** | AI prototype for hospital audit and revenue recovery in healthcare finance operations |
 | **Alagoas Political Intelligence** | ETL pipelines, territorial intelligence and electoral/public-data insights for municipalities in Alagoas |
-| **Document Governance Engine (DGE)** | Document organization, integrity verification, migration, auditability and secure credential handling |
+| **[RUAI/DGE](https://github.com/danmotafs/ruai-dge)** | Open method for rational multi-AI use: task routing, document governance, human approval and traceable records |
 | **StreetFi Angels** | SocialFi/digital identity MVP for informal workers and local merchants, born in a Solana hackathon |
 | **Ainda Dá Tempo Brasil** | Gamified learning products for Brazilian public-exam preparation |
 
